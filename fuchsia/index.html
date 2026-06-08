@@ -1,0 +1,2883 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coverage — fuchsia — Sheaf</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font: 14px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; margin: 0; color: #1d1d1f; background: #fafafa; }
+    header { background: #1d1d1f; color: #fff; padding: 14px 24px; }
+    header h1 { margin: 0; font-size: 16px; font-weight: 600; }
+    header h1 a { color: #fff; text-decoration: none; }
+    header .meta { color: #999; font-size: 12px; margin-top: 4px; }
+    nav { background: #2c2c2e; padding: 8px 24px; }
+    nav a { color: #ddd; text-decoration: none; margin-right: 18px; font-size: 13px; }
+    nav a:hover, nav a.active { color: #fff; border-bottom: 2px solid #fff; }
+    main { max-width: 1280px; margin: 0 auto; padding: 24px; }
+    h2 { font-size: 20px; margin: 0 0 12px; }
+    h3 { font-size: 16px; margin: 24px 0 8px; }
+    table { width: 100%; border-collapse: collapse; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+    th, td { padding: 8px 12px; text-align: left; border-bottom: 1px solid #eee; font-size: 13px; }
+    th { background: #f5f5f7; font-weight: 600; cursor: pointer; user-select: none; position: sticky; top: 0; }
+    th:hover { background: #eaeaef; }
+    th[data-sort]::after { content: " ⇅"; color: #aaa; font-size: 10px; }
+    tr:hover { background: #f9f9fb; }
+    td.num { text-align: right; font-variant-numeric: tabular-nums; }
+    code { font: 13px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; background: #f1f1f3; padding: 1px 5px; border-radius: 3px; }
+    a { color: #0066cc; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .pill { display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: 11px; font-weight: 500; }
+    .pill-green  { background: #d3f3da; color: #1f6c33; }
+    .pill-yellow { background: #fdf2cc; color: #886a08; }
+    .pill-red    { background: #fadbd5; color: #8a2718; }
+    .pill-gray   { background: #ececef; color: #545458; }
+    .pill-blue   { background: #d6e8fd; color: #0a4a96; }
+    .summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin-bottom: 24px; }
+    .summary .card { background: #fff; padding: 14px; border-radius: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+    .summary .card .label { color: #6e6e73; font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; }
+    .summary .card .value { font-size: 24px; font-weight: 600; color: #1d1d1f; margin-top: 4px; }
+    .gap-list { margin: 0; padding-left: 18px; }
+    .empty { color: #8e8e93; font-style: italic; }
+    .doc-excerpt { background: #f5f5f7; border-left: 3px solid #ccc; padding: 10px 12px; margin: 8px 0; font-size: 13px; color: #444; white-space: pre-wrap; }
+    .ref-list { list-style: none; padding: 0; margin: 0; }
+    .ref-list li { padding: 6px 0; border-bottom: 1px solid #f0f0f4; }
+    .ref-list li:last-child { border-bottom: none; }
+    .ref-list .meta-row { color: #6e6e73; font-size: 12px; margin-top: 2px; }
+    footer { color: #999; font-size: 11px; padding: 24px; text-align: center; }
+    input[type="search"] { width: 100%; padding: 8px 12px; border: 1px solid #ddd; border-radius: 4px; font-size: 14px; margin-bottom: 12px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1><a href="index.html">Sheaf</a> · fuchsia · Fuchsia OS — fuchsia.io</h1>
+    <div class="meta">Generated 2026-05-22 07:20 PDT · 212 elements · 248 findings</div>
+  </header>
+  <nav>
+    <a href="index.html" class="active">Elements</a>
+    <a href="findings.html" class="">Findings</a>
+  </nav>
+  <main>
+    
+<div class="summary">
+  <div class="card"><div class="label">Elements</div><div class="value">212</div></div>
+  <div class="card"><div class="label">Documented</div><div class="value">100</div></div>
+  <div class="card"><div class="label">Tested</div><div class="value">11</div></div>
+  <div class="card"><div class="label">Findings</div><div class="value">248</div></div>
+  <div class="card"><div class="label">Libraries</div><div class="value">3</div></div>
+</div>
+
+<h2>Elements</h2>
+<input type="search" class="tablesearch" data-target="#elements" placeholder="Filter by id, library, kind…">
+
+<table id="elements" class="sortable">
+  <thead>
+    <tr>
+      <th data-sort="str">Element</th>
+      <th data-sort="str">Kind</th>
+      <th data-sort="str">Library</th>
+      <th data-sort="num">Tests</th>
+      <th data-sort="num">Docs</th>
+      <th data-sort="num">Examples</th>
+      <th>Missing</th>
+    </tr>
+  </thead>
+  <tbody>
+  
+    <tr>
+      <td><a href="elements/cpp-src-storage-lib-vfs-cpp-connection-directory-connection-h-directoryconnection-eec7dd35.html"><code>cpp:src/storage/lib/vfs/cpp/connection/directory_connection.h#DirectoryConnection</code></a></td>
+      <td>CPP_CLASS</td>
+      <td></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/cpp-src-storage-lib-vfs-cpp-connection-file-connection-h-fileconnection-0e5dfcf3.html"><code>cpp:src/storage/lib/vfs/cpp/connection/file_connection.h#FileConnection</code></a></td>
+      <td>CPP_CLASS</td>
+      <td></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/cpp-src-storage-lib-vfs-cpp-connection-node-connection-h-nodeconnection-c77a27c5.html"><code>cpp:src/storage/lib/vfs/cpp/connection/node_connection.h#NodeConnection</code></a></td>
+      <td>CPP_CLASS</td>
+      <td></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-abilities-518da968.html"><code>fuchsia.io/Abilities</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-advisorylocking-35f06e90.html"><code>fuchsia.io/AdvisoryLocking</code></a></td>
+      <td>PROTOCOL</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-advisorylocking-advisorylock-aa87ec53.html"><code>fuchsia.io/AdvisoryLocking.AdvisoryLock</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-connectioninfo-1cc15e94.html"><code>fuchsia.io/ConnectionInfo</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-directory-protocol-name-771da20b.html"><code>fuchsia.io/DIRECTORY_PROTOCOL_NAME</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-directory-7b6036cd.html"><code>fuchsia.io/Directory</code></a></td>
+      <td>PROTOCOL</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="69"><span class="pill pill-green">69</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-directory-advisorylock-4aa235f9.html"><code>fuchsia.io/Directory.AdvisoryLock</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-directory-clone-f49e28fb.html"><code>fuchsia.io/Directory.Clone</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-directory-clone2-d42f224f.html"><code>fuchsia.io/Directory.Clone2</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-directory-close-feb494e8.html"><code>fuchsia.io/Directory.Close</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-directory-createsymlink-893804ec.html"><code>fuchsia.io/Directory.CreateSymlink</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-directory-deprecatedclone-56e62dc8.html"><code>fuchsia.io/Directory.DeprecatedClone</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-directory-deprecatedgetattr-aed8466d.html"><code>fuchsia.io/Directory.DeprecatedGetAttr</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-directory-deprecatedgetflags-01784bfa.html"><code>fuchsia.io/Directory.DeprecatedGetFlags</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-directory-deprecatedopen-fd265f44.html"><code>fuchsia.io/Directory.DeprecatedOpen</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-directory-deprecatedsetattr-4b5eec94.html"><code>fuchsia.io/Directory.DeprecatedSetAttr</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-directory-deprecatedsetflags-af480ecd.html"><code>fuchsia.io/Directory.DeprecatedSetFlags</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-directory-getattr-8a10d2ef.html"><code>fuchsia.io/Directory.GetAttr</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-directory-getattributes-dacc2b13.html"><code>fuchsia.io/Directory.GetAttributes</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-directory-getextendedattribute-2cbeae2f.html"><code>fuchsia.io/Directory.GetExtendedAttribute</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-directory-getflags-1edee8ca.html"><code>fuchsia.io/Directory.GetFlags</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-directory-gettoken-0bea7755.html"><code>fuchsia.io/Directory.GetToken</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-directory-link-4681a698.html"><code>fuchsia.io/Directory.Link</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-directory-listextendedattributes-249ad418.html"><code>fuchsia.io/Directory.ListExtendedAttributes</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-directory-onopen-6e5b6b22.html"><code>fuchsia.io/Directory.OnOpen</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-directory-onrepresentation-6a4c0750.html"><code>fuchsia.io/Directory.OnRepresentation</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-directory-open-d6547cff.html"><code>fuchsia.io/Directory.Open</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="2"><span class="pill pill-yellow">2</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-directory-open3-d9b6cba9.html"><code>fuchsia.io/Directory.Open3</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-directory-query-f04591af.html"><code>fuchsia.io/Directory.Query</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-directory-queryfilesystem-9e554e65.html"><code>fuchsia.io/Directory.QueryFilesystem</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-directory-readdirents-14916b2a.html"><code>fuchsia.io/Directory.ReadDirents</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-directory-removeextendedattribute-e1bd8c19.html"><code>fuchsia.io/Directory.RemoveExtendedAttribute</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-directory-rename-de28993b.html"><code>fuchsia.io/Directory.Rename</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-directory-rewind-594705f8.html"><code>fuchsia.io/Directory.Rewind</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-directory-setattr-ccc2eef6.html"><code>fuchsia.io/Directory.SetAttr</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-directory-setextendedattribute-e5b18fba.html"><code>fuchsia.io/Directory.SetExtendedAttribute</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-directory-setflags-e58f0020.html"><code>fuchsia.io/Directory.SetFlags</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-directory-sync-c0c6e23c.html"><code>fuchsia.io/Directory.Sync</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-directory-unlink-ed7b8da7.html"><code>fuchsia.io/Directory.Unlink</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-directory-updateattributes-f06ebfe9.html"><code>fuchsia.io/Directory.UpdateAttributes</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-directory-watch-79d851a5.html"><code>fuchsia.io/Directory.Watch</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-directoryinfo-5c12ae55.html"><code>fuchsia.io/DirectoryInfo</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-directorywatcher-79edb50b.html"><code>fuchsia.io/DirectoryWatcher</code></a></td>
+      <td>PROTOCOL</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-direnttype-7e2f2dbb.html"><code>fuchsia.io/DirentType</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-emptystruct-b00e3d96.html"><code>fuchsia.io/EmptyStruct</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-extendedattributeiterator-f1057148.html"><code>fuchsia.io/ExtendedAttributeIterator</code></a></td>
+      <td>PROTOCOL</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-extendedattributeiterator-getnext-a7452e1c.html"><code>fuchsia.io/ExtendedAttributeIterator.GetNext</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-extendedattributename-3e250571.html"><code>fuchsia.io/ExtendedAttributeName</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-extendedattributevalue-d3db72cd.html"><code>fuchsia.io/ExtendedAttributeValue</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-file-protocol-name-6fd871eb.html"><code>fuchsia.io/FILE_PROTOCOL_NAME</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-flag-temporary-as-not-linkable-64df60c9.html"><code>fuchsia.io/FLAG_TEMPORARY_AS_NOT_LINKABLE</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-file-3d1b2565.html"><code>fuchsia.io/File</code></a></td>
+      <td>PROTOCOL</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="69"><span class="pill pill-green">69</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-file-advisorylock-c90407ba.html"><code>fuchsia.io/File.AdvisoryLock</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-file-allocate-2efd570b.html"><code>fuchsia.io/File.Allocate</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-file-clone-8b198014.html"><code>fuchsia.io/File.Clone</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-file-clone2-4d312dd6.html"><code>fuchsia.io/File.Clone2</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-file-close-1ea494bf.html"><code>fuchsia.io/File.Close</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-file-deprecatedclone-b2b7b42a.html"><code>fuchsia.io/File.DeprecatedClone</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-file-deprecatedgetattr-d6a30ddc.html"><code>fuchsia.io/File.DeprecatedGetAttr</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-file-deprecatedgetflags-dadc24a5.html"><code>fuchsia.io/File.DeprecatedGetFlags</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-file-deprecatedsetattr-081af7aa.html"><code>fuchsia.io/File.DeprecatedSetAttr</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-file-deprecatedsetflags-29e5680d.html"><code>fuchsia.io/File.DeprecatedSetFlags</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-file-describe-bc0629c6.html"><code>fuchsia.io/File.Describe</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-file-enableverity-bbb8aefa.html"><code>fuchsia.io/File.EnableVerity</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-file-getattr-be83408f.html"><code>fuchsia.io/File.GetAttr</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="3"><span class="pill pill-green">3</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-file-getattributes-bf9bfabf.html"><code>fuchsia.io/File.GetAttributes</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-file-getbackingmemory-2bf6cb54.html"><code>fuchsia.io/File.GetBackingMemory</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-file-getextendedattribute-d7e64300.html"><code>fuchsia.io/File.GetExtendedAttribute</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-file-getflags-5aa0ce56.html"><code>fuchsia.io/File.GetFlags</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-file-linkinto-272b5cd7.html"><code>fuchsia.io/File.LinkInto</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-file-listextendedattributes-430e24cc.html"><code>fuchsia.io/File.ListExtendedAttributes</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-file-onopen-b415aa0c.html"><code>fuchsia.io/File.OnOpen</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-file-onrepresentation-dd002d03.html"><code>fuchsia.io/File.OnRepresentation</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-file-query-9c3cd320.html"><code>fuchsia.io/File.Query</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-file-queryfilesystem-0301e245.html"><code>fuchsia.io/File.QueryFilesystem</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-file-read-de8e8c29.html"><code>fuchsia.io/File.Read</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="3"><span class="pill pill-green">3</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-file-readat-3e720da6.html"><code>fuchsia.io/File.ReadAt</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-file-removeextendedattribute-85fd2af8.html"><code>fuchsia.io/File.RemoveExtendedAttribute</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-file-resize-3a743505.html"><code>fuchsia.io/File.Resize</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-file-seek-07522c16.html"><code>fuchsia.io/File.Seek</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-file-setattr-72882cf1.html"><code>fuchsia.io/File.SetAttr</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-file-setextendedattribute-aeda0f68.html"><code>fuchsia.io/File.SetExtendedAttribute</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-file-setflags-052735c7.html"><code>fuchsia.io/File.SetFlags</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-file-sync-4c40ea8f.html"><code>fuchsia.io/File.Sync</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-file-updateattributes-1760c644.html"><code>fuchsia.io/File.UpdateAttributes</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-file-write-829f4632.html"><code>fuchsia.io/File.Write</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="3"><span class="pill pill-green">3</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-file-writeat-2b795e04.html"><code>fuchsia.io/File.WriteAt</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-fileinfo-b2838f0a.html"><code>fuchsia.io/FileInfo</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-filesignal-f1fe66af.html"><code>fuchsia.io/FileSignal</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-flags-2c5cacfd.html"><code>fuchsia.io/Flags</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="2"><span class="pill pill-yellow">2</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-hashalgorithm-80aae17e.html"><code>fuchsia.io/HashAlgorithm</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-inherited-write-permissions-7480fa6c.html"><code>fuchsia.io/INHERITED_WRITE_PERMISSIONS</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-ino-unknown-198d97eb.html"><code>fuchsia.io/INO_UNKNOWN</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-id-6df4d83f.html"><code>fuchsia.io/Id</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-linkable-3bc9ce16.html"><code>fuchsia.io/Linkable</code></a></td>
+      <td>PROTOCOL</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-linkable-linkinto-743ea046.html"><code>fuchsia.io/Linkable.LinkInto</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-mask-known-permissions-7d0427e9.html"><code>fuchsia.io/MASK_KNOWN_PERMISSIONS</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-mask-known-protocols-d9e9934d.html"><code>fuchsia.io/MASK_KNOWN_PROTOCOLS</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-mask-permission-flags-199126e7.html"><code>fuchsia.io/MASK_PERMISSION_FLAGS</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-mask-posix-flags-0d07ec3e.html"><code>fuchsia.io/MASK_POSIX_FLAGS</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-max-attribute-name-72199352.html"><code>fuchsia.io/MAX_ATTRIBUTE_NAME</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-max-buf-c942b4e2.html"><code>fuchsia.io/MAX_BUF</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-max-filename-ec2cab46.html"><code>fuchsia.io/MAX_FILENAME</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-max-fs-name-buffer-1c48f6a9.html"><code>fuchsia.io/MAX_FS_NAME_BUFFER</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-max-inline-attribute-value-03ad68af.html"><code>fuchsia.io/MAX_INLINE_ATTRIBUTE_VALUE</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-max-list-attributes-chunk-253ba0b4.html"><code>fuchsia.io/MAX_LIST_ATTRIBUTES_CHUNK</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-max-name-length-b3b98af8.html"><code>fuchsia.io/MAX_NAME_LENGTH</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-max-path-length-55fc1dc9.html"><code>fuchsia.io/MAX_PATH_LENGTH</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-max-selinux-context-attribute-len-511b8af4.html"><code>fuchsia.io/MAX_SELINUX_CONTEXT_ATTRIBUTE_LEN</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-max-transfer-size-e8a8215d.html"><code>fuchsia.io/MAX_TRANSFER_SIZE</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-modetype-be1a17c3.html"><code>fuchsia.io/ModeType</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-mutablenodeattributes-f67de637.html"><code>fuchsia.io/MutableNodeAttributes</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-node-protocol-name-411637aa.html"><code>fuchsia.io/NODE_PROTOCOL_NAME</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-name-ed0fc42c.html"><code>fuchsia.io/Name</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-node-d08e9f0d.html"><code>fuchsia.io/Node</code></a></td>
+      <td>PROTOCOL</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="74"><span class="pill pill-green">74</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-node-clone-e5f07701.html"><code>fuchsia.io/Node.Clone</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-node-clone2-f900cb53.html"><code>fuchsia.io/Node.Clone2</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-node-close-7e657fad.html"><code>fuchsia.io/Node.Close</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-node-deprecatedclone-47759436.html"><code>fuchsia.io/Node.DeprecatedClone</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-node-deprecatedgetattr-86348802.html"><code>fuchsia.io/Node.DeprecatedGetAttr</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-node-deprecatedgetflags-feb5ae40.html"><code>fuchsia.io/Node.DeprecatedGetFlags</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-node-deprecatedsetattr-f8990405.html"><code>fuchsia.io/Node.DeprecatedSetAttr</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-node-deprecatedsetflags-58c3e9d4.html"><code>fuchsia.io/Node.DeprecatedSetFlags</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-node-getattr-b0ae48a2.html"><code>fuchsia.io/Node.GetAttr</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-node-getattributes-3b05ea38.html"><code>fuchsia.io/Node.GetAttributes</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-node-getextendedattribute-db76ebfd.html"><code>fuchsia.io/Node.GetExtendedAttribute</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-node-getflags-23ec648f.html"><code>fuchsia.io/Node.GetFlags</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="2"><span class="pill pill-yellow">2</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-node-listextendedattributes-d0fc07e0.html"><code>fuchsia.io/Node.ListExtendedAttributes</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-node-onopen-9bc37a9d.html"><code>fuchsia.io/Node.OnOpen</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-node-onrepresentation-0c510ad8.html"><code>fuchsia.io/Node.OnRepresentation</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-node-query-a4ea0ea7.html"><code>fuchsia.io/Node.Query</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-node-queryfilesystem-1f5d4b30.html"><code>fuchsia.io/Node.QueryFilesystem</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-node-removeextendedattribute-2d03f99b.html"><code>fuchsia.io/Node.RemoveExtendedAttribute</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-node-setattr-070a736b.html"><code>fuchsia.io/Node.SetAttr</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-node-setextendedattribute-3cf281f6.html"><code>fuchsia.io/Node.SetExtendedAttribute</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-node-setflags-a81e7985.html"><code>fuchsia.io/Node.SetFlags</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="2"><span class="pill pill-yellow">2</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-node-sync-49dcb50a.html"><code>fuchsia.io/Node.Sync</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-node-updateattributes-08bf895a.html"><code>fuchsia.io/Node.UpdateAttributes</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-nodeattributeflags-70357d79.html"><code>fuchsia.io/NodeAttributeFlags</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-nodeattributes-a55b3edb.html"><code>fuchsia.io/NodeAttributes</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-nodeattributes2-3db38815.html"><code>fuchsia.io/NodeAttributes2</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-nodeattributesquery-8f94075b.html"><code>fuchsia.io/NodeAttributesQuery</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-nodeinfo-8e644c8a.html"><code>fuchsia.io/NodeInfo</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-nodeprotocolkinds-60cb705a.html"><code>fuchsia.io/NodeProtocolKinds</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-open-flags-allowed-with-node-reference-60408f97.html"><code>fuchsia.io/OPEN_FLAGS_ALLOWED_WITH_NODE_REFERENCE</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-open-rights-e0a07ad8.html"><code>fuchsia.io/OPEN_RIGHTS</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-openflags-bccb8bb7.html"><code>fuchsia.io/OpenFlags</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-openable-5baf3d36.html"><code>fuchsia.io/Openable</code></a></td>
+      <td>PROTOCOL</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-openable-open-ae661df7.html"><code>fuchsia.io/Openable.Open</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-operations-afda6721.html"><code>fuchsia.io/Operations</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="19"><span class="pill pill-green">19</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-options-901ee104.html"><code>fuchsia.io/Options</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-perm-executable-d0727c72.html"><code>fuchsia.io/PERM_EXECUTABLE</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-perm-readable-a92d747c.html"><code>fuchsia.io/PERM_READABLE</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-perm-writable-05bcb028.html"><code>fuchsia.io/PERM_WRITABLE</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-path-16fc12b9.html"><code>fuchsia.io/Path</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-rw-star-dir-ce8a25a8.html"><code>fuchsia.io/RW_STAR_DIR</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-rx-star-dir-f836df0f.html"><code>fuchsia.io/RX_STAR_DIR</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-r-star-dir-726299c4.html"><code>fuchsia.io/R_STAR_DIR</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-readable-15cc7b54.html"><code>fuchsia.io/Readable</code></a></td>
+      <td>PROTOCOL</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-readable-read-4c01b891.html"><code>fuchsia.io/Readable.Read</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-rights-39b90991.html"><code>fuchsia.io/Rights</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="4"><span class="pill pill-green">4</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-selinux-context-name-c0f13600.html"><code>fuchsia.io/SELINUX_CONTEXT_NAME</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-symlink-protocol-name-559ded9c.html"><code>fuchsia.io/SYMLINK_PROTOCOL_NAME</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-seekorigin-d419640c.html"><code>fuchsia.io/SeekOrigin</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-symlink-b4405a86.html"><code>fuchsia.io/Symlink</code></a></td>
+      <td>PROTOCOL</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-symlink-clone-adb0c6b7.html"><code>fuchsia.io/Symlink.Clone</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-symlink-clone2-c72b9395.html"><code>fuchsia.io/Symlink.Clone2</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-symlink-close-8dc6b65a.html"><code>fuchsia.io/Symlink.Close</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-symlink-deprecatedclone-9353d255.html"><code>fuchsia.io/Symlink.DeprecatedClone</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-symlink-deprecatedgetattr-385c66fd.html"><code>fuchsia.io/Symlink.DeprecatedGetAttr</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-symlink-deprecatedgetflags-489166a4.html"><code>fuchsia.io/Symlink.DeprecatedGetFlags</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-symlink-deprecatedsetattr-9ff25986.html"><code>fuchsia.io/Symlink.DeprecatedSetAttr</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-symlink-deprecatedsetflags-c2610b43.html"><code>fuchsia.io/Symlink.DeprecatedSetFlags</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-symlink-describe-f33198e8.html"><code>fuchsia.io/Symlink.Describe</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-symlink-getattr-0b71839c.html"><code>fuchsia.io/Symlink.GetAttr</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-symlink-getattributes-d8700326.html"><code>fuchsia.io/Symlink.GetAttributes</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-symlink-getextendedattribute-8acc09ca.html"><code>fuchsia.io/Symlink.GetExtendedAttribute</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-symlink-getflags-f93cf77f.html"><code>fuchsia.io/Symlink.GetFlags</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-symlink-linkinto-858cb977.html"><code>fuchsia.io/Symlink.LinkInto</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-symlink-listextendedattributes-f5ad9dca.html"><code>fuchsia.io/Symlink.ListExtendedAttributes</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-symlink-onopen-ac7067a3.html"><code>fuchsia.io/Symlink.OnOpen</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-symlink-onrepresentation-913c882b.html"><code>fuchsia.io/Symlink.OnRepresentation</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-symlink-open-b2c9368e.html"><code>fuchsia.io/Symlink.Open</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-symlink-query-0ed0051a.html"><code>fuchsia.io/Symlink.Query</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-symlink-queryfilesystem-f15d586b.html"><code>fuchsia.io/Symlink.QueryFilesystem</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-symlink-removeextendedattribute-4cd5469b.html"><code>fuchsia.io/Symlink.RemoveExtendedAttribute</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-symlink-setattr-7115b04b.html"><code>fuchsia.io/Symlink.SetAttr</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-symlink-setextendedattribute-d29a8a0b.html"><code>fuchsia.io/Symlink.SetExtendedAttribute</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-symlink-setflags-471adc70.html"><code>fuchsia.io/Symlink.SetFlags</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-symlink-sync-9146408b.html"><code>fuchsia.io/Symlink.Sync</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-symlink-updateattributes-04ccc8d1.html"><code>fuchsia.io/Symlink.UpdateAttributes</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-symlinkinfo-3aac8035.html"><code>fuchsia.io/SymlinkInfo</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-symlinktarget-a615b5ff.html"><code>fuchsia.io/SymlinkTarget</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-token-6fe03675.html"><code>fuchsia.io/Token</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-transfer-7d9eb7c2.html"><code>fuchsia.io/Transfer</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-verificationoptions-9739e9b4.html"><code>fuchsia.io/VerificationOptions</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-w-star-dir-50866053.html"><code>fuchsia.io/W_STAR_DIR</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-watchevent-96fc75b9.html"><code>fuchsia.io/WatchEvent</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-watchmask-db936db9.html"><code>fuchsia.io/WatchMask</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-writable-f967da80.html"><code>fuchsia.io/Writable</code></a></td>
+      <td>PROTOCOL</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-writable-write-85013bc6.html"><code>fuchsia.io/Writable.Write</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-io-x-star-dir-0e557ae2.html"><code>fuchsia.io/X_STAR_DIR</code></a></td>
+      <td>TYPE</td>
+      <td>fuchsia.io</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-unknown-cloneable-570af4ef.html"><code>fuchsia.unknown/Cloneable</code></a></td>
+      <td>PROTOCOL</td>
+      <td>fuchsia.unknown</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-unknown-cloneable-clone-798a16a2.html"><code>fuchsia.unknown/Cloneable.Clone</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.unknown</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-unknown-cloneable-clone2-a290ff70.html"><code>fuchsia.unknown/Cloneable.Clone2</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.unknown</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-unknown-closeable-a469c04b.html"><code>fuchsia.unknown/Closeable</code></a></td>
+      <td>PROTOCOL</td>
+      <td>fuchsia.unknown</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-unknown-closeable-close-58b49c84.html"><code>fuchsia.unknown/Closeable.Close</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.unknown</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-unknown-queryable-59519126.html"><code>fuchsia.unknown/Queryable</code></a></td>
+      <td>PROTOCOL</td>
+      <td>fuchsia.unknown</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="1"><span class="pill pill-yellow">1</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+    <tr>
+      <td><a href="elements/fuchsia-unknown-queryable-query-06fcec9d.html"><code>fuchsia.unknown/Queryable.Query</code></a></td>
+      <td>METHOD</td>
+      <td>fuchsia.unknown</td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td class="num" data-val="0"><span class="pill pill-red">0</span></td>
+      <td>
+        <span class="pill pill-red">docs.reference</span> <span class="pill pill-red">examples</span> <span class="pill pill-red">tests</span> 
+        
+      </td>
+    </tr>
+  
+  </tbody>
+</table>
+
+  </main>
+  <footer>sheaf v0.1 · static report</footer>
+
+  <script>
+    
+    document.querySelectorAll('table.sortable').forEach(function(tbl) {
+      var ths = tbl.querySelectorAll('th[data-sort]');
+      ths.forEach(function(th, i) {
+        th.addEventListener('click', function() {
+          var rows = Array.from(tbl.querySelectorAll('tbody tr'));
+          var type = th.dataset.sort;
+          var dir = th.dataset.dir === 'asc' ? 'desc' : 'asc';
+          th.dataset.dir = dir;
+          rows.sort(function(a, b) {
+            var av = a.children[i].dataset.val || a.children[i].textContent.trim();
+            var bv = b.children[i].dataset.val || b.children[i].textContent.trim();
+            if (type === 'num') { av = parseFloat(av) || 0; bv = parseFloat(bv) || 0; }
+            if (av < bv) return dir === 'asc' ? -1 : 1;
+            if (av > bv) return dir === 'asc' ?  1 : -1;
+            return 0;
+          });
+          var tbody = tbl.querySelector('tbody');
+          rows.forEach(function(r) { tbody.appendChild(r); });
+        });
+      });
+    });
+    document.querySelectorAll('input.tablesearch').forEach(function(inp) {
+      inp.addEventListener('input', function() {
+        var q = inp.value.toLowerCase();
+        var tbl = document.querySelector(inp.dataset.target);
+        tbl.querySelectorAll('tbody tr').forEach(function(r) {
+          r.style.display = r.textContent.toLowerCase().includes(q) ? '' : 'none';
+        });
+      });
+    });
+  </script>
+</body>
+</html>
